@@ -9,9 +9,10 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <title>Hemit</title>
   <style>
-    .navbar{
+    .navbar {
       background-color: black;
     }
+
     .container-fluid img {
       width: 100px;
     }
@@ -94,6 +95,24 @@
 
       list-style: none;
     }
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+
+    h4 {
+      font-size: 18px;
+    }
+
+    .col-12 {
+      box-shadow: 1px 1px 0px black;
+    }
+
+    .img1 img {
+      padding-right: 20px;
+      padding-bottom: 20px;
+    }
   </style>
 </head>
 
@@ -154,10 +173,35 @@
           <img src="Screenshot_2026-02-09_202017-removebg-preview.png" alt="">
         </div>
       </div>
-        <div class="ms-auto d-lg-none">
-          <i class="bi bi-search text-white fs-4"></i>
-        </div>
-    </div>
+      <div class="d-flex align-items-center ms-auto d-lg-none">
+        <i class="bi bi-search text-white fs-4 me-3"></i>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+          <button class="navbar-toggler border-0 " type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mobileMenu">
+            <ul class="navbar-nav flex-row flex-wrap gap-3">
+              <li class="nav-item"><a href="">All</a></li>
+              <li class="nav-item"><a href="">Fresh</a></li>
+              <li class="nav-item"><a href="">Mx Player</a></li>
+              <li class="nav-item"><a href="">Sell</a></li>
+              <li class="nav-item"><a href="">Bestsellers</a></li>
+              <li class="nav-item"><a href="">Today's Deals</a></li>
+              <li class="nav-item"><a href="">Mobiles</a></li>
+              <li class="nav-item"><a href="">Customer Service</a></li>
+              <li class="nav-item"><a href="">New Releases</a></li>
+              <li class="nav-item"><a href="">Prime</a></li>
+              <li class="nav-item"><a href="">Fashion</a></li>
+              <li class="nav-item"><a href="">Electronics</a></li>
+              <li class="nav-item"><a href="">Amazon Pay</a></li>
+              <li class="nav-item"><a href="">Home & Kitchan</a></li>
+              <li class="nav-item"><a href="">Computers</a></li>
+              <li class="nav-item"><a href="">Books</a></li>
+              <li class="nav-item"><a href="">Gift Cards</a></li>
+            </ul>
+          </div>
+      </div>
   </nav>
   <nav class="navbar navbar-expand-lg bg-black">
 
@@ -190,26 +234,130 @@
   </nav>
 
   <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
-  <div class="carousel-inner">
-    <div class="carousel-item active" data-bs-interval="10000">
-      <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="10000">
+        <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item" data-bs-interval="2000">
+        <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+      </div>
     </div>
-    <div class="carousel-item" data-bs-interval="2000">
-      <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
-    </div>
-    <div class="carousel-item">
-      <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+
+  <div class="container text-center mt-5">
+    <div class="row mb-4">
+      <div class="col-12 col-md-6 col-lg-3 mt-1">
+        <h4 class="mb-4 mt-4">
+          Revamp your home in | <br> style</h4>
+        <div class="img d-flex">
+          <div class="img1">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+        <div class="img d-flex">
+          <div class="img1 mb-3">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <h4 class="mt-4 mb-4">Bulk order discounts + Up to 18% GST savings
+        </h4>
+        <div class="img d-flex">
+          <div class="img1">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+        <div class="img d-flex">
+          <div class="img1 mb-4">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <h4 class="mt-4 mb-4">Appliances for your home | Up to 55% off
+        </h4>
+        <div class="img d-flex">
+          <div class="img1">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+        <div class="img d-flex">
+          <div class="img1 mb-4">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <h4 class="mt-4 mb-4">Starting ₹49 | Deals on home essentials
+        </h4>
+        <div class="img d-flex">
+          <div class="img1">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+        <div class="img d-flex">
+          <div class="img1">
+            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+          <div class="img2">
+            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+
+          </div>
+        </div>
+      </div>
     </div>
   </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
 
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
