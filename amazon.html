@@ -2,367 +2,573 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <title>Hemit</title>
-  <style>
-    .navbar {
-      background-color: black;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Hemit</title>
+    <style>
+        .navbar {
+            background-color: black;
+        }
 
-    .container-fluid img {
-      width: 100px;
-    }
+        .container-fluid img {
+            width: 100px;
+        }
 
-    .collapse navbar-collapse {
-      color: aliceblue;
-    }
+        .collapse navbar-collapse {
+            color: aliceblue;
+        }
 
-    html,
-    body {
-      overflow-x: hidden;
-      width: 100%;
-    }
+        html,
+        body {
+            overflow-x: hidden;
+            width: 100%;
+        }
 
-    .select1 select {
-      width: 50px;
-      height: 50px;
-      margin-left: 50px;
-      border-bottom-left-radius: 10px;
-      border-top-left-radius: 10px;
-      padding-left: 10px;
-      background-color: #d4d4d4;
-    }
+        .select1 select {
+            width: 50px;
+            height: 50px;
+            margin-left: 50px;
+            border-bottom-left-radius: 10px;
+            border-top-left-radius: 10px;
+            padding-left: 10px;
+            background-color: #d4d4d4;
+        }
 
-    @media (min-width: 992px) {
-      .select1 {
-        display: flex !important;
-        align-items: center;
-        margin-left: 50px;
-      }
-    }
+        @media (min-width: 992px) {
+            .select1 {
+                display: flex !important;
+                align-items: center;
+                margin-left: 50px;
+            }
+        }
 
-    .select1 select {
-      width: 50px;
-      height: 50px;
-      border-bottom-left-radius: 10px;
-      border-top-left-radius: 10px;
-      padding-left: 10px;
-      background-color: #d4d4d4;
-      margin-left: 0px;
-    }
+        .select1 select {
+            width: 50px;
+            height: 50px;
+            border-bottom-left-radius: 10px;
+            border-top-left-radius: 10px;
+            padding-left: 10px;
+            background-color: #d4d4d4;
+            margin-left: 0px;
+        }
 
-    .select1 input {
-      width: 600px;
-      height: 50px;
-      font-size: larger;
-      padding-left: 10px;
-    }
+        .select1 input {
+            width: 600px;
+            height: 50px;
+            font-size: larger;
+            padding-left: 10px;
+        }
 
-    .select1 img {
-      width: 50px;
-      height: 50px;
-      border-top-right-radius: 10px;
-      border-bottom-right-radius: 10px;
+        .select1 img {
+            width: 50px;
+            height: 50px;
+            border-top-right-radius: 10px;
+            border-bottom-right-radius: 10px;
 
-    }
+        }
 
-    .India img {
-      width: 40px;
-      height: 30px;
-      margin-left: 20px;
-    }
+        .India img {
+            width: 40px;
+            height: 30px;
+            margin-left: 20px;
+        }
 
-    .shivam1 ul {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      padding-left: 10px;
-      width: 100%;
-      height: 50px;
-      background-color: black;
-    }
+        .shivam1 ul {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding-left: 10px;
+            width: 100%;
+            height: 50px;
+            background-color: black;
+        }
 
-    a {
-      color: white;
-      text-decoration: none;
-    }
+        a {
+            color: white;
+            text-decoration: none;
+        }
 
-    li {
+        li {
 
-      list-style: none;
-    }
+            list-style: none;
+        }
 
-    img {
-      width: 100%;
-      height: auto;
-    }
+        .d-flex.align-items-center {
+            white-space: nowrap;
+        }
 
-    h4 {
-      font-size: 18px;
-    }
+        .bi-search {
+            display: inline-block;
+        }
 
-    .col-12 {
-      box-shadow: 1px 1px 0px black;
-    }
+        .col-6 img {
+            width: 200px;
+        }
 
-    .img1 img {
-      padding-right: 20px;
-      padding-bottom: 20px;
-    }
-  </style>
+        .mt-2 a {
+            color: blue;
+        }
+    </style>
 </head>
 
 <body>
 
-  <nav class="navbar navbar-expand-lg">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid hemit">
+            <img src="file_0000000090907209a22848c5dd24a3af_1-removebg-preview (1).png" class="img-fluid">
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="text-header text-white ms-3 d-none d-lg-block">
+                    <p class="mb-0">Delivering to Himmatnagar <br>383001</p>
+                    <p class="mb-0">Update Loction</p>
+                </div>
+                <div class="select1">
+                    <select>
+                        <option value="">All</option>
+                        <option value="">All Categories</option>
+                        <option value="">Alexa Skills</option>
+                        <option value="">Amazon Devices</option>
+                        <option value="">Amazon Fashion</option>
+                        <option value="">Amazon Fresh</option>
+                        <option value="">Amazon Pharmacy</option>
+                        <option value="">Appliances</option>
+                        <option value="">Apps & Games</option>
+                        <option value="">Audible Audiobooks</option>
+                        <option value="">Baby</option>
+                        <option value="">Beauty</option>
+                        <option value="">Books</option>
+                        <option value="">Car & Accessories</option>
+                        <option value="">Clothing & Accessories</option>
+                        <option value="">Collectibles</option>
+                        <option value="">Computers & Accessories</option>
+                        <option value="">Deals</option>
+                        <option value="">Electronics</option>
+                        <option value="">Furniture</option>
+                        <option value="">Garden & Outdoors</option>
+
+                    </select>
+                    <input type="text" id="text" name="text" placeholder="Search Amazon.in">
+                    <img src="images.png" alt="">
+                </div>
+                <div class="India d-flex d-none d-lg-flex">
+                    <img src="Flag_of_India.svg.webp" alt="">
+                    <h4 class="text-white">En</h4>
+                </div>
+                <div class="text-A ms-5 d-none d-lg-block">
+
+                    <p class="text-white mb-0">Hello,sign in</p>
+                    <h6 class="text-white">Account & <br>Lists</h6>
+                </div>
+                <div class="text-B ms-5 d-none d-lg-block">
+
+                    <p class="text-white mb-0">Returns <br>&</p>
+                    <h6 class="text-white">Orders</h6>
+                </div>
+                <div class="img ms-3">
+                    <img src="Screenshot_2026-02-09_202017-removebg-preview.png" alt="">
+                </div>
+            </div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-black">
+            <div class="d-flex align-items-center ms-auto d-lg-none flex-nowrap">
+                <i class="bi bi-search text-white fs-4 me-3"></i>
+                <button class="navbar-toggler border-0 " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mobileMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mobileMenu">
+                    <ul class="navbar-nav flex-row flex-wrap gap-3">
+                        <li class="nav-item"><a href="">All</a></li>
+                        <li class="nav-item"><a href="">Fresh</a></li>
+                        <li class="nav-item"><a href="">Mx Player</a></li>
+                        <li class="nav-item"><a href="">Sell</a></li>
+                        <li class="nav-item"><a href="">Bestsellers</a></li>
+                        <li class="nav-item"><a href="">Today's Deals</a></li>
+                        <li class="nav-item"><a href="">Mobiles</a></li>
+                        <li class="nav-item"><a href="">Customer Service</a></li>
+                        <li class="nav-item"><a href="">New Releases</a></li>
+                        <li class="nav-item"><a href="">Prime</a></li>
+                        <li class="nav-item"><a href="">Fashion</a></li>
+                        <li class="nav-item"><a href="">Electronics</a></li>
+                        <li class="nav-item"><a href="">Amazon Pay</a></li>
+                        <li class="nav-item"><a href="">Home & Kitchan</a></li>
+                        <li class="nav-item"><a href="">Computers</a></li>
+                        <li class="nav-item"><a href="">Books</a></li>
+                        <li class="nav-item"><a href="">Gift Cards</a></li>
+                    </ul>
+                </div>
+            </div>
+            </div>
+            </nav>
+    <!-- Mobile Search + Button -->
+
+    <!-- Menu -->
+     
+    <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="10000">
+                <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
     <div class="container-fluid">
-      <img src="file_0000000090907209a22848c5dd24a3af_1-removebg-preview (1).png" class="img-fluid">
 
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <div class="text-header text-white ms-3 d-none d-lg-block">
-          <p class="mb-0">Delivering to Himmatnagar <br>383001</p>
-          <p class="mb-0">Update Loction</p>
+        <!-- Banner Image -->
+
+        <!-- Cards Section -->
+        <div class="row g-3 mt-1 ms-5 me-5">
+
+            <!-- Card 1 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="border p-3 h-100">
+                    <h4 class="text-center mb-3">Revamp your home in <br> style</h4>
+
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="186x116_Home_storage_1._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="186x116_Home_lighting_2._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="border p-3 h-100">
+                    <h4 class="text-center mb-3">
+                        Bulk order discounts + Up to 18% GST savings
+                    </h4>
+
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <img src="Laptops_186_116_10._SY116_CB777673831_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="KitchenAppliances_186_116_10._SY116_CB777673831_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="OfficeChairs_186_116_10._SY116_CB777673831_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="ABdelivery_186_116._SY116_CB776314701_.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="border p-3 h-100">
+                    <h4 class="text-center mb-3">
+                        Appliances for your home | Up to 55% off
+                    </h4>
+
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <img src="Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg" class="img-fluid"
+                                alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="Appliances-QC-PC-186x116--B08345R1ZW._SY116_CB667322346_.jpg" class="img-fluid"
+                                alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="Appliances-QC-PC-186x116--B07G5J5FYP._SY116_CB667322346_.jpg" class="img-fluid"
+                                alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="186x116---wm._SY116_CB667322346_.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class="border p-3 h-100">
+                    <h4 class="text-center mb-3">
+                        Starting ₹49 | Deals on home essentials
+                    </h4>
+
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <img src="Wipes_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="Shower_heads_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="Tools_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="col-6">
+                            <img src="Wallpapers_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
         </div>
-        <div class="select1">
-          <select>
-            <option value="">All</option>
-            <option value="">All Categories</option>
-            <option value="">Alexa Skills</option>
-            <option value="">Amazon Devices</option>
-            <option value="">Amazon Fashion</option>
-            <option value="">Amazon Fresh</option>
-            <option value="">Amazon Pharmacy</option>
-            <option value="">Appliances</option>
-            <option value="">Apps & Games</option>
-            <option value="">Audible Audiobooks</option>
-            <option value="">Baby</option>
-            <option value="">Beauty</option>
-            <option value="">Books</option>
-            <option value="">Car & Accessories</option>
-            <option value="">Clothing & Accessories</option>
-            <option value="">Collectibles</option>
-            <option value="">Computers & Accessories</option>
-            <option value="">Deals</option>
-            <option value="">Electronics</option>
-            <option value="">Furniture</option>
-            <option value="">Garden & Outdoors</option>
 
-          </select>
-          <input type="text" id="text" name="text" placeholder="Search Amazon.in">
-          <img src="images.png" alt="">
-        </div>
-        <div class="India d-flex d-none d-lg-flex">
-          <img src="Flag_of_India.svg.webp" alt="">
-          <h4 class="text-white">En</h4>
-        </div>
-        <div class="text-A ms-5 d-none d-lg-block">
-
-          <p class="text-white mb-0">Hello,sign in</p>
-          <h6 class="text-white">Account & <br>Lists</h6>
-        </div>
-        <div class="text-B ms-5 d-none d-lg-block">
-
-          <p class="text-white mb-0">Returns <br>&</p>
-          <h6 class="text-white">Orders</h6>
-        </div>
-        <div class="img ms-3">
-          <img src="Screenshot_2026-02-09_202017-removebg-preview.png" alt="">
-        </div>
-      </div>
-      <div class="d-flex align-items-center ms-auto d-lg-none">
-        <i class="bi bi-search text-white fs-4 me-3"></i>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-black">
-          <button class="navbar-toggler border-0 " type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-
-          <div class="collapse navbar-collapse" id="mobileMenu">
-            <ul class="navbar-nav flex-row flex-wrap gap-3">
-              <li class="nav-item"><a href="">All</a></li>
-              <li class="nav-item"><a href="">Fresh</a></li>
-              <li class="nav-item"><a href="">Mx Player</a></li>
-              <li class="nav-item"><a href="">Sell</a></li>
-              <li class="nav-item"><a href="">Bestsellers</a></li>
-              <li class="nav-item"><a href="">Today's Deals</a></li>
-              <li class="nav-item"><a href="">Mobiles</a></li>
-              <li class="nav-item"><a href="">Customer Service</a></li>
-              <li class="nav-item"><a href="">New Releases</a></li>
-              <li class="nav-item"><a href="">Prime</a></li>
-              <li class="nav-item"><a href="">Fashion</a></li>
-              <li class="nav-item"><a href="">Electronics</a></li>
-              <li class="nav-item"><a href="">Amazon Pay</a></li>
-              <li class="nav-item"><a href="">Home & Kitchan</a></li>
-              <li class="nav-item"><a href="">Computers</a></li>
-              <li class="nav-item"><a href="">Books</a></li>
-              <li class="nav-item"><a href="">Gift Cards</a></li>
-            </ul>
-          </div>
-      </div>
-  </nav>
-  <nav class="navbar navbar-expand-lg bg-black">
-
-    <button class="navbar-toggler d-none d-lg-block" type="button" data-bs-toggle="collapse"
-      data-bs-target="#mobileMenu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse d-none d-lg-block" id="mobileMenu">
-      <ul class="navbar-nav d-flex flex-row flex-wrap gap-3">
-        <li class="nav-item"><a href="">All</a></li>
-        <li class="nav-item"><a href="">Fresh</a></li>
-        <li class="nav-item"><a href="">Mx Player</a></li>
-        <li class="nav-item"><a href="">Sell</a></li>
-        <li class="nav-item"><a href="">Bestsellers</a></li>
-        <li class="nav-item"><a href="">Today's Deals</a></li>
-        <li class="nav-item"><a href="">Mobiles</a></li>
-        <li class="nav-item"><a href="">Customer Service</a></li>
-        <li class="nav-item"><a href="">New Releases</a></li>
-        <li class="nav-item"><a href="">Prime</a></li>
-        <li class="nav-item"><a href="">Fashion</a></li>
-        <li class="nav-item"><a href="">Electronics</a></li>
-        <li class="nav-item"><a href="">Amazon Pay</a></li>
-        <li class="nav-item"><a href="">Home & Kitchan</a></li>
-        <li class="nav-item"><a href="">Computers</a></li>
-        <li class="nav-item"><a href="">Books</a></li>
-        <li class="nav-item"><a href="">Gift Cards</a></li>
-      </ul>
     </div>
-  </nav>
+    <!-- flex -->
 
-  <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
-    <div class="carousel-inner">
-      <div class="carousel-item active" data-bs-interval="10000">
-        <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
-      </div>
-      <div class="carousel-item" data-bs-interval="2000">
-        <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
-      </div>
-      <div class="carousel-item">
-        <img src="af_pc_2x._CB792409181_.jpg" class="d-block w-100" alt="...">
-      </div>
+
+    <div class="container mt-5">
+        <h2 class="mb-4">
+            Starting ₹70,348 | From daily commutes to weekend thrills
+        </h2>
+
+        <div class="d-flex overflow-auto gap-3">
+            <img src="71Ilh7r3+AL._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71GvHvqqFKL._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="81CEjSdYKQL._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71fvH2BN9-L._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71IIn83pF6L._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71+CsirvJ2L._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="61163L3zeYL._AC_SY200_.jpg" class="img-fluid" alt="">
+        </div>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
-  </div>
+    <div class="row g-3 mt-5 ms-5 me-5">
 
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="border p-3 h-100">
+                <h4 class="text-center mb-3">Revamp your home in <br> style</h4>
 
-
-  <div class="container text-center mt-5">
-    <div class="row mb-4">
-      <div class="col-12 col-md-6 col-lg-3 mt-1">
-        <h4 class="mb-4 mt-4">
-          Revamp your home in | <br> style</h4>
-        <div class="img d-flex">
-          <div class="img1">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-        </div>
-        <div class="img d-flex">
-          <div class="img1 mb-3">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
-
-          </div>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="186x116_Home_storage_1._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="186x116_Home_lighting_2._SY116_CB555624324_.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+            </div>
         </div>
 
-      </div>
-      <div class="col-12 col-md-6 col-lg-3">
-        <h4 class="mt-4 mb-4">Bulk order discounts + Up to 18% GST savings
-        </h4>
-        <div class="img d-flex">
-          <div class="img1">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="border p-3 h-100">
+                <h4 class="text-center mb-3">
+                    Bulk order discounts + Up to 18% GST savings
+                </h4>
 
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
-
-          </div>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <img src="Laptops_186_116_10._SY116_CB777673831_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="KitchenAppliances_186_116_10._SY116_CB777673831_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="OfficeChairs_186_116_10._SY116_CB777673831_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="ABdelivery_186_116._SY116_CB776314701_.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="img d-flex">
-          <div class="img1 mb-4">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
 
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="border p-3 h-100">
+                <h4 class="text-center mb-3">
+                    Appliances for your home | Up to 55% off
+                </h4>
 
-          </div>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <img src="Appliances-QC-PC-186x116--B08RDL6H79._SY116_CB667322346_.jpg" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="Appliances-QC-PC-186x116--B08345R1ZW._SY116_CB667322346_.jpg" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="Appliances-QC-PC-186x116--B07G5J5FYP._SY116_CB667322346_.jpg" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="186x116---wm._SY116_CB667322346_.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="col-12 col-md-6 col-lg-3">
-        <h4 class="mt-4 mb-4">Appliances for your home | Up to 55% off
-        </h4>
-        <div class="img d-flex">
-          <div class="img1">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
 
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="border p-3 h-100">
+                <h4 class="text-center mb-3">
+                    Starting ₹49 | Deals on home essentials
+                </h4>
 
-          </div>
+                <div class="row g-2">
+                    <div class="col-6">
+                        <img src="Wipes_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="Shower_heads_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="Tools_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img src="Wallpapers_low_res_V1._SY116_CB549138744_.jpg" class="img-fluid" alt="">
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="img d-flex">
-          <div class="img1 mb-4">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
 
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-        </div>
-      </div>
-      <div class="col-12 col-md-6 col-lg-3">
-        <h4 class="mt-4 mb-4">Starting ₹49 | Deals on home essentials
-        </h4>
-        <div class="img d-flex">
-          <div class="img1">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-        </div>
-        <div class="img d-flex">
-          <div class="img1">
-            <img src="186x116_Home_furnishings_2._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-          <div class="img2">
-            <img src="186x116_Home_decor_1._SY116_CB555624324_.jpg" alt="">
-
-          </div>
-        </div>
-      </div>
     </div>
-  </div>
+
+    </div>
 
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"></script>
+    <div class="container mt-5">
+        <h2 class="mb-4">
+            Starting ₹70,348 | From daily commutes to weekend thrills
+        </h2>
+
+        <div class="d-flex overflow-auto gap-3">
+            <img src="71Ilh7r3+AL._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71GvHvqqFKL._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="81CEjSdYKQL._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71fvH2BN9-L._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71IIn83pF6L._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="71+CsirvJ2L._AC_SY200_.jpg" class="img-fluid" alt="">
+            <img src="61163L3zeYL._AC_SY200_.jpg" class="img-fluid" alt="">
+        </div>
+    </div>
+
+
+    <!-- Sign In Section -->
+    <div class="container border-top border-bottom py-4 text-center mt-5">
+        <h3>See personalized recommendations</h3>
+
+        <button class="btn btn-warning px-5">
+            Sign in
+        </button>
+
+        <div class="mt-2">
+            <span>New customer?</span>
+            <a href="#">Start here</a>
+        </div>
+    </div>
+
+    <!-- Back To Top -->
+    <div class="bg-primary text-white text-center py-3">
+        Back to top
+    </div>
+
+    <!-- Footer Links -->
+    <div class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h5>Get to know us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">About Amazon</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Press Releases</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Amazon Science</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h5>Connect With Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Facebook</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Twitter</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Instagram</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h5>Make Money with Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Sell on Amazon</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Amazon Global Selling</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Become an Affiliate</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Advertise Your Products</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h5>Let Us Help You</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Your Account</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Returns Centre</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Help</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <hr class="m-0">
+
+    <!-- Amazon Logo Section -->
+    <div class="bg-dark py-4">
+        <div class="container d-flex justify-content-center align-items-center gap-3 flex-wrap">
+
+            <img src="file_0000000090907209a22848c5dd24a3af_1-removebg-preview (1).png" width="100" alt="">
+
+            <select class="form-select w-auto">
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Gujarati</option>
+            </select>
+
+            <div class="d-flex align-items-center">
+                <img src="Flag_of_India.svg.webp" width="30" alt="">
+                <span class="text-white ms-2">India</span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>
